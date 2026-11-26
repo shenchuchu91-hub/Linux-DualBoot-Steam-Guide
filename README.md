@@ -1,14 +1,12 @@
-<div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Monochrome Banner"/>
-</div>
+<p align="center">
+  <img src="./assets/banner.jpg" width="100%" alt="" />
+</p>
 
----
+<p align="center"><sub>雨还在下</sub></p>
 
-# linux-dualboot-steam-guide
+# Win + Arch 双系统
 
-windows + arch dual-boot config, rtc/utc time sync, ntfs mount, proton troubleshoot.
-
----
+时间差 8 小时、NTFS 只读、GRUB 看不到 Windows、Steam 跨盘。改注册表和挂载之前先看对应那一节。
 
 ## 目录索引 (Index)
 
@@ -178,5 +176,5 @@ Exec=env LANG=zh_CN.UTF-8 antigravity --lang=zh-CN %U
 ---
 
 <div align="center">
-  <sub>雨声未停 · 保持冷清 · 独行其道</sub>
+  <sub>雨还在下</sub>
 </div>
